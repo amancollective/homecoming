@@ -1,0 +1,27 @@
+# Lets "Deploy to Render" set up Homecoming in a few clicks. Your patients and texts are
+# kept on a disk, which needs one of Render's paid plans.
+services:
+  - type: web
+    name: homecoming
+    runtime: node
+    plan: starter
+    buildCommand: echo "Nothing to build"
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    disk:
+      name: homecoming-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: HOMECOMING_PASSWORD
+        generateValue: true
+      - key: HOMECOMING_SECRET
+        generateValue: true
+      - key: HOMECOMING_DATA_DIR
+        value: /var/data
+      - key: HOMECOMING_TRUST_PROXY
+        value: "1"
+      - key: HOMECOMING_PUBLIC_URL
+        sync: false

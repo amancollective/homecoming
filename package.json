@@ -1,0 +1,37 @@
+{
+  "name": "homecoming",
+  "version": "1.0.0",
+  "description": "Reviews and recall for independent dental practices. After each visit, one text asking for a Google review, the same for every patient; when patients are due back, a text offering two open times they book by replying 1 or 2; replies go to your office manager; and a monthly report. You host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/homecoming",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/homecoming.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/homecoming/issues"
+  },
+  "keywords": [
+    "dental",
+    "dentist",
+    "recall",
+    "reviews",
+    "google-reviews",
+    "sms",
+    "twilio",
+    "practice",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homecoming: reviews and recall for dental practices</title>
+  <meta name="description" content="Homecoming asks every patient for a Google review after their visit, texts them when they're due back with two times they can book by replying, and shows you every month how the practice is growing. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#F5FAF8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Homecoming" width="180" height="44">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/homecoming#install-it">Install</a><a href="https://github.com/amancollective/homecoming">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>More reviews and fuller recall books. <em>One report shows it working.</em></h1>
+      <p>For independent dental practices. Homecoming asks patients for a Google review after their visit, texts them when they're due back with two times they can book by replying, and shows you every month how the practice is growing.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/homecoming#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Homecoming's Today page for a made-up dental practice in December: 17 new Google reviews, rated 4.9, 4 recalls booked by text, 2 new patients and 9 review requests sent. Grace Kim booked her check-up for Thursday December 17 at 2:30 PM by text, and Maya Rivera left a note for the office manager.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Review requests after visits</b>One text a few hours after the appointment, with your Google review link. Every patient gets the same words, at most once a year.</li>
+        <li><b>Recall by text</b>When a patient is due back, a text offers your next two open hygiene times. They reply 1 or 2, and it's booked.</li>
+        <li><b>A private way to reply</b>Any reply that isn't a booking goes to your office manager, by email and in the dashboard.</li>
+        <li><b>One monthly report</b>New Google reviews, recalls booked, new patients and requests sent, ready to print.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Fair and careful</h2>
+      <p>Google doesn't allow review requests that filter out unhappy patients or offer rewards, so Homecoming asks every patient the same way. Texts go only to patients who agreed to them, a STOP reply ends them, and they never mention treatment. Visits come from a CSV export of your practice software, or from its integrations through a small API.</p>
+<pre>docker run -d -p 8080:8080 -v homecoming-data:/data \
+  -e HOMECOMING_PASSWORD='choose-a-long-password' \
+  -e HOMECOMING_PUBLIC_URL='https://recall.yourpractice.com' \
+  homecoming</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Homecoming is made by Aman Dudeja. To get it set up for your practice, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Homecoming is open source under the GNU AGPL, version 3. The demo's practice, patients and figures are made up. Google and Twilio are trademarks of their owners; Homecoming isn't made by either or connected with them.</footer>
+</body>
+</html>
